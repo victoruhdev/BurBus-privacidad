@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidad — BurBus (com.burbus.app)</title>
+  <meta name="description"
+    content="Política de privacidad y transparencia de BurBus, aplicación independiente de autobuses urbanos de Burgos.">
+  <meta name="theme-color" content="#8C1D2C">
+  <style>
+    :root {
+      --primary: #8C1D2C;
+      --on-primary: #FFFFFF;
+      --primary-container: #FFD9DC;
+      --on-primary-container: #3B050F;
+      --tertiary: #735C00;
+      --tertiary-container: #FFE08B;
+      --on-tertiary-container: #241A00;
+      --surface: #FDF8F1;
+      --surface-card: #F2ECE3;
+      --surface-card-high: #EAE1D4;
+      --ink: #1D1B17;
+      --muted: #4C463D;
+      --outline: #CFC5B9;
+      --accent-gold: #EEBF74;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #FFB2BA;
+        --on-primary: #560A19;
+        --primary-container: #731222;
+        --on-primary-container: #FFD9DC;
+        --tertiary: #EEBF74;
+        --tertiary-container: #5C4300;
+        --on-tertiary-container: #FFDEA8;
+        --surface: #15130F;
+        --surface-card: #221F1A;
+        --surface-card-high: #2C2924;
+        --ink: #E8E2D9;
+        --muted: #CFC5B9;
+        --outline: #4C463D;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Roboto Flex", Roboto, "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--surface);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: #8C1D2C;
+      color: #FDF8F1;
+      padding: 36px 20px 32px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+    }
+
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .brand-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      overflow: hidden;
+      flex: none;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+    }
+
+    .brand-icon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .hero h1 {
+      margin: 0 0 4px;
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.15;
+    }
+
+    .hero h1 .gold {
+      color: #EEBF74;
+    }
+
+    .hero p {
+      margin: 0;
+      font-size: 15px;
+      color: #FFD9DC;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+      font-size: 13px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-card);
+      color: var(--muted);
+      border: 1px solid var(--outline);
+      font-weight: 600;
+    }
+
+    .pill code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--ink);
+    }
+
+    .summary-box {
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      border-radius: 20px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .summary-box strong {
+      display: block;
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .summary-box p {
+      margin: 0;
+      font-size: 14.5px;
+    }
+
+    section.card {
+      background: var(--surface-card);
+      border: 1px solid var(--outline);
+      border-radius: 22px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.2px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .service-grid {
+      display: grid;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .service-item {
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+
+    .service-item h3 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .service-item p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      opacity: 0.85;
+    }
+
+    .notice-card {
+      background: var(--surface-card-high);
+      border-left: 4px solid #8C1D2C;
+    }
+
+    footer {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 20px 40px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 600px) {
+      section.card {
+        padding: 18px 16px;
+      }
+
+      .hero {
+        padding: 28px 16px 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-icon" aria-hidden="true">
+        <svg viewBox="18 18 72 72" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="0" width="108" height="108" fill="#7A1826" />
+          <g fill="none" stroke="#FDF8F1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M40 78 V30 H54 A11 11 0 0 1 54 52 H40" />
+            <path d="M40 52 H55 A13 13 0 0 1 55 78 H40" />
+          </g>
+          <circle cx="40" cy="52" r="7.5" fill="#FDF8F1" />
+          <circle cx="40" cy="52" r="3.5" fill="#7A1826" />
+          <circle cx="68" cy="65" r="7" fill="#EEBF74" />
+          <circle cx="68" cy="65" r="2.75" fill="#7A1826" />
+        </svg>
+      </div>
+      <div>
+        <h1>Política de Privacidad · Bur<span class="gold">Bus</span></h1>
+        <p>Autobuses urbanos de Burgos · Transparencia y tratamiento de datos</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="meta-bar">
+      <span class="pill">Aplicación: <code>BurBus</code></span>
+      <span class="pill">Paquete Android: <code>com.burbus.app</code></span>
+      <span class="pill">Última actualización: 16 de diciembre de 2026</span>
+    </div>
+
+    <div class="summary-box">
+      <strong>Resumen en una frase</strong>
+      <p>
+        BurBus no requiere cuenta de usuario, no muestra anuncios, no incluye analítica ni cookies de seguimiento,
+        y nunca vende ni comparte tus datos personales. La ubicación es 100 % opcional y solo se usa mientras tienes
+        la aplicación abierta.
+      </p>
+    </div>
+
+    <section class="card">
+      <h2>1. Responsable e identificación</h2>
+      <p>
+        Esta Política de Privacidad regula el tratamiento de información en la aplicación Android
+        <strong>BurBus</strong> (identificador de paquete <code>com.burbus.app</code>), un proyecto independiente
+        para consultar líneas, paradas, horarios y rutas de los autobuses urbanos de Burgos.
+      </p>
+      <p>
+        Si tienes dudas, sugerencias o cualquier consulta relacionada con tu privacidad, puedes contactar con el
+        desarrollador en: <a href="mailto:[TU_EMAIL]">victorub.dev@gmail.com</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Sin cuentas, sin anuncios y sin seguimiento</h2>
+      <ul>
+        <li><strong>Sin registro ni perfiles:</strong> BurBus funciona al instante sin correo, contraseña ni creación de
+          cuenta.</li>
+        <li><strong>Sin publicidad ni analítica:</strong> la aplicación no integra redes publicitarias, no usa el ID de
+          publicidad de Android (<code>AD_ID</code>), no emplea cookies ni SDKs de analítica o telemetría de terceros.
+        </li>
+        <li><strong>Datos guardados únicamente en tu teléfono:</strong> tus paradas y líneas favoritas, el historial
+          reciente del buscador y tus preferencias de apariencia (tema claro/oscuro o colores dinámicos) se almacenan
+          exclusivamente de forma local en tu dispositivo (Room y DataStore). Puedes borrar tu historial desde la propia
+          aplicación o eliminar todos los datos locales desinstalándola.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Permiso de ubicación (opcional y solo en primer plano)</h2>
+      <p>
+        BurBus solicita los permisos <code>ACCESS_COARSE_LOCATION</code> y <code>ACCESS_FINE_LOCATION</code>
+        <strong>únicamente si tú decides activarlos</strong>. La aplicación es completamente funcional sin conceder
+        este permiso, y <strong>no solicita ni utiliza ubicación en segundo plano</strong>
+        (<code>ACCESS_BACKGROUND_LOCATION</code>).
+      </p>
+      <p>Cuando concedes permiso de ubicación, solo se usa mientras la aplicación está visible en pantalla para:</p>
+      <ul>
+        <li><strong>Paradas cercanas («Cerca de ti») y mapa:</strong> calcular localmente en tu dispositivo la distancia
+          y el tiempo estimado a pie hasta las paradas próximas y centrar el mapa en tu posición. En estas funciones,
+          tus coordenadas <strong>no salen nunca del teléfono</strong>.</li>
+        <li><strong>Planificador de rutas A→B usando «Mi ubicación»:</strong> si seleccionas expresamente tu ubicación
+          actual como origen o destino con conexión a internet, las coordenadas de ese trayecto se envían de forma
+          puntual y cifrada (HTTPS) al servicio público de cálculo peatonal OSRM para trazar el tramo a pie por calles
+          reales. Ese cálculo es <strong>efímero</strong>: no se almacena en servidores propios ni se vincula a ninguna
+          identidad.</li>
+      </ul>
+      <p>
+        Para obtener la posición del dispositivo, BurBus utiliza Google Play Services Location cuando está disponible
+        en tu teléfono y, en dispositivos sin Google Play Services, el gestor de ubicación nativo de Android.
+        Puedes revocar el permiso en cualquier momento desde los Ajustes de Android.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Servicios externos consultados por HTTPS</h2>
+      <p>
+        La base de datos de líneas, paradas y horarios programados reside dentro de tu dispositivo para funcionar
+        sin conexión. Cuando dispones de conexión a internet, BurBus consulta exclusivamente los siguientes servicios
+        externos mediante conexiones cifradas <strong>HTTPS (TLS)</strong>:
+      </p>
+      <div class="service-grid">
+        <div class="service-item">
+          <h3>1. Portal público de movilidad de Burgos (movilidad.aytoburgos.es)</h3>
+          <p>
+            Se consulta al ver una parada o seleccionar una línea en el mapa para obtener estimaciones de llegada en
+            tiempo real y la posición de los autobuses activos. <strong>Solo se envían códigos públicos de parada o
+              números de línea</strong>; nunca se envían tu ubicación, cookies ni identificadores personales.
+          </p>
+        </div>
+        <div class="service-item">
+          <h3>2. OpenFreeMap y OpenStreetMap</h3>
+          <p>
+            Se descargan teselas vectoriales públicas para mostrar el mapa interactivo de Burgos. Como en cualquier
+            conexión web estándar, el servidor recibe la dirección IP de red necesaria para entregar el mapa.
+          </p>
+        </div>
+        <div class="service-item">
+          <h3>3. Photon (Komoot)</h3>
+          <p>
+            Se utiliza en el planificador de rutas cuando escribes una calle o lugar de Burgos para autocompletar
+            direcciones. Solo se envía el texto escrito y el área fija de Burgos (nunca tu ubicación GPS).
+          </p>
+        </div>
+        <div class="service-item">
+          <h3>4. OSRM (routing.openstreetmap.de)</h3>
+          <p>
+            Se utiliza en el planificador A→B para calcular tramos a pie por calles y puentes reales. Recibe únicamente
+            las coordenadas de inicio y fin del tramo peatonal solicitado (que pueden incluir tu posición solo si
+            eliges «Mi ubicación» como origen o destino), procesándose de forma efímera sin cuentas ni almacenamiento
+            propio.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>5. Menores de edad y cambios en esta política</h2>
+      <p>
+        BurBus es una herramienta general de información de transporte público que no recopila datos personales de
+        ningún usuario, incluidos menores de edad.
+      </p>
+      <p>
+        Si en futuras versiones se incorporasen nuevas funciones que afecten a esta política, actualizaremos esta
+        página reflejando la fecha de revisión correspondiente.
+      </p>
+    </section>
+
+    <section class="card notice-card">
+      <h2>6. Aviso de independencia y atribución de datos abiertos</h2>
+      <p>
+        <strong>BurBus es una aplicación independiente y no oficial.</strong> No está afiliada, patrocinada ni
+        respaldada por el Ayuntamiento de Burgos ni por su servicio municipal de autobuses urbanos (SMYT).
+      </p>
+      <ul>
+        <li>
+          <strong>Red, paradas y horarios offline:</strong> datos abiertos GTFS procedentes del
+          <a href="https://nap.transportes.gob.es/" target="_blank" rel="noopener noreferrer">Punto de Acceso Nacional
+            de transporte multimodal (NAP)</a>
+          del Ministerio de Transportes y Movilidad Sostenible (antes MITMA).
+        </li>
+        <li>
+          <strong>Tiempos estimados y autobuses en directo:</strong> consultados en el portal público
+          <a href="https://movilidad.aytoburgos.es/rutas-en-directo" target="_blank"
+            rel="noopener noreferrer">movilidad.aytoburgos.es</a>,
+          sujetos a la disponibilidad del servicio municipal. Para información oficial, consulta los canales del
+          Ayuntamiento de Burgos.
+        </li>
+        <li>
+          <strong>Cartografía y cálculo peatonal:</strong> © colaboradores de
+          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>,
+          teselas <a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>,
+          Photon (Komoot) y OSRM.
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <span>BurBus · <code>com.burbus.app</code></span>
+    <span>Contacto: <a href="mailto:[TU_EMAIL]">[TU_EMAIL]</a></span>
+  </footer>
+
+</body>
+
+</html>
